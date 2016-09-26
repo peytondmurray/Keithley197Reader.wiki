@@ -1,0 +1,1 @@
+This is a little utility I wrote to read a Keithley 197 voltmeter over GPIB. It plots using pyqtgraph.
